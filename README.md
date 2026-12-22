@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Microsoft Azure Blob Storage is a service for storing large amounts of unstructured object data, such as text or binary data, that can be accessed from anywhere in the world via HTTP or HTTPS.
+Microsoft Azure Blob Storage is a service for storing large amounts of unstructured object data, such as text or binary data, that can be accessed from anywhere in the world via HTTP or HTTPS. Its date-versioned REST API (x-ms-version, latest 2027-03-07) manages containers and block, append and page blobs at https://{accountName}.blob.core.windows.net, with official SDKs for .NET, Java, JavaScript, Python, Go and Rust, the Azure CLI, and storage tools in the Azure MCP Server.
 
 **Areas:** Microsoft Azure · Blobs · Cloud Storage · Microsoft · Object Storage · Storage
 
@@ -72,11 +72,12 @@ Microsoft Azure Blob Storage is a service for storing large amounts of unstructu
 
 Everything profiled for Azure Blob Storage is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/microsoft-azure-blob-storage/](https://apis.io/providers/microsoft-azure-blob-storage/)** — or go straight to one of the APIs or properties below.
 
-### APIs (7)
+### APIs (8)
 
 - [Azure Data Lake Storage Gen2 REST API](https://apis.io/apis/microsoft-azure-blob-storage/azure-data-lake-storage-gen2-rest-api/) — The Azure Data Lake Storage Gen2 REST APIs allow interaction with Azure Blob Storage through a file system interface. They enable creation and management of…
+- [Azure Blob Storage Azure Storage Blob Service API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-azure-storage-blob-service-api/) — The Azure Storage Blob Service API from Azure Blob Storage — 1 operation(s) for azure storage blob service.
 - [Azure Blob Storage Append Blobs API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-append-blobs-api/) — Operations specific to append blobs including append block
-- [Azure Blob Storage Azure Blob Storage REST API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-azure-blob-storage-rest-api-api/) — The Azure Blob Storage REST API API from Azure Blob Storage — 1 operation(s) for azure blob storage rest api.
+- [Azure Blob Storage Azure Blob Storage REST API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-azure-blob-storage-rest-api-api/) — The Azure Blob Storage REST API API from Azure Blob Storage, for azure blob storage rest api.
 - [Azure Blob Storage Blobs API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-blobs-api/) — Operations on blobs including get, put, delete, and metadata
 - [Azure Blob Storage Block Blobs API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-block-blobs-api/) — Operations specific to block blobs including put block and put block list
 - [Azure Blob Storage Containers API](https://apis.io/apis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-containers-api/) — Operations on blob containers
@@ -86,13 +87,19 @@ Everything profiled for Azure Blob Storage is published on APIs.io rather than i
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Microsoft Azure Blob Storage Events](https://apis.io/asyncapis/microsoft-azure-blob-storage/microsoft-azure-blob-storage-events/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Microsoft Azure Blob Storage Agentic Access](https://apis.io/agentic-access/microsoft-azure-blob-storage/microsoft-azure-blob-storage-agentic-access/)
+- [Azure Blob Storage Agentic Access](https://apis.io/agentic-access/microsoft-azure-blob-storage/microsoft-azure-blob-storage-agentic-access/)
 
-#### JSON Schema (8)
+#### JSON Schema (15)
 
 The data models the API reads and writes.
 
@@ -104,12 +111,25 @@ The data models the API reads and writes.
 - [Metrics](https://apis.io/schemas/microsoft-azure-blob-storage/azure-blob-storage-metrics/)
 - [RetentionPolicy](https://apis.io/schemas/microsoft-azure-blob-storage/azure-blob-storage-retentionpolicy/)
 - [StorageServiceProperties](https://apis.io/schemas/microsoft-azure-blob-storage/azure-blob-storage-storageserviceproperties/)
+- [BlobList](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-blob-list/)
+- [ListBlobsFlatSegmentResponse](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-list-blobs-flat-segment-response/)
+- [ListBlobsHierarchySegmentResponse](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-list-blobs-hierarchy-segment-response/)
+- [ListContainersSegmentResponse](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-list-containers-segment-response/)
+- [QueryRequest](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-query-request/)
+- [StorageServiceProperties](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-storage-service-properties/)
+- [UserDelegationKey](https://apis.io/schemas/microsoft-azure-blob-storage/microsoft-azure-blob-storage-user-delegation-key/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
 - [Azure Blob Storage Structure](https://apis.io/json-structure/microsoft-azure-blob-storage/azure-blob-storage-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Microsoft Azure Blob Storage Context](https://apis.io/jsonld/microsoft-azure-blob-storage/microsoft-azure-blob-storage-context/)
 
 #### Vocabulary (1)
 
@@ -145,36 +165,49 @@ Postman and Open Collection request collections.
 - [Azure Blob Storage REST Append Blobs ?restype=service&comp=stats API](https://apis.io/collections/microsoft-azure-blob-storage/postman-microsoft-azure-blob-storage-restype-service-comp-stats-api/)
 - [Azure Blob Storage REST Append Blobs ?restype=service&comp=userdelegationkey API](https://apis.io/collections/microsoft-azure-blob-storage/postman-microsoft-azure-blob-storage-restype-service-comp-userdelegationkey-api/)
 
-#### Governance rules (1)
+#### Overlays (1)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Azure Blob Storage Azure Storage Blob Service Api Phrasing Overlay](https://apis.io/overlays/microsoft-azure-blob-storage/microsoft-azure-blob-storage-azure-storage-blob-service-api-phrasing-overlay/)
+
+#### Governance rules (2)
 
 Spectral rulesets for the provider's contracts.
 
 - [Azure Blob Storage — jsonschema rules](https://apis.io/rules/microsoft-azure-blob-storage/microsoft-azure-blob-storage-jsonschema-spectral-rules/)
+- [Azure Blob Storage API Rules](https://apis.io/rules/microsoft-azure-blob-storage/microsoft-azure-blob-storage-rules/)
 
 #### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Microsoft Azure Blob Storage Authentication](https://apis.io/security/microsoft-azure-blob-storage/microsoft-azure-blob-storage-authentication/)
-- [Microsoft Azure Blob Storage Domain Security](https://apis.io/security/microsoft-azure-blob-storage/microsoft-azure-blob-storage-domain-security/)
+- [Azure Blob Storage Authentication](https://apis.io/security/microsoft-azure-blob-storage/microsoft-azure-blob-storage-authentication/)
+- [Azure Blob Storage Domain Security](https://apis.io/security/microsoft-azure-blob-storage/microsoft-azure-blob-storage-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Azure Blob Storage Scopes](https://apis.io/scopes/microsoft-azure-blob-storage/microsoft-azure-blob-storage-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Microsoft Azure Blob Storage Plans Pricing](https://apis.io/plans/microsoft-azure-blob-storage/microsoft-azure-blob-storage-plans-pricing/)
+- [Azure Blob Storage Plans Pricing](https://apis.io/plans/microsoft-azure-blob-storage/microsoft-azure-blob-storage-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Microsoft Azure Blob Storage Rate Limits](https://apis.io/rate-limits/microsoft-azure-blob-storage/microsoft-azure-blob-storage-rate-limits/)
+- [Azure Blob Storage Rate Limits](https://apis.io/rate-limits/microsoft-azure-blob-storage/microsoft-azure-blob-storage-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Microsoft Azure Blob Storage Finops](https://apis.io/finops/microsoft-azure-blob-storage/microsoft-azure-blob-storage-finops/)
+- [Azure Blob Storage Finops](https://apis.io/finops/microsoft-azure-blob-storage/microsoft-azure-blob-storage-finops/)
 
 ## Where to find this API
 
@@ -195,32 +228,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 56.9** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 66.3** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 64.3 |
-| Contract quality | 50.8 |
-| Contract governance | 9.8 |
-| Operational transparency | 52.6 |
-| Developer ergonomics | 72.6 |
-| Access clarity | 52.6 |
+| Discoverability | 76.7 |
+| Contract quality | 61.9 |
+| Contract governance | 22.0 |
+| Operational transparency | 83.3 |
+| Developer ergonomics | 81.5 |
+| Access clarity | 36.2 |
 
-**Agent readiness 26.9** — agent-aware
+**Agent readiness 37.9** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | yes |
 | Agentic Access | derived (partial credit) |
 | Reversibility Documented | verified |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
+| Error Semantics | documented (partial credit) |
 | OpenAPI Examples | documented (partial credit) |
 | Rate Limit Signal | documented (partial credit) |
-| Event Surface Described | — |
-| Agent Skills | — |
+| Event Surface Described | verified |
+| Agent Skills | derived (partial credit) |
 | Well Known Catalog | — |
 | Consent Identity | — |
 | Agent Card | — |
@@ -231,8 +264,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 19.6** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 34.3** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/microsoft-azure-blob-storage/](https://apis.io/providers/microsoft-azure-blob-storage/).
 
